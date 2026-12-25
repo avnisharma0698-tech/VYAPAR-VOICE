@@ -1,0 +1,69 @@
+
+import React from 'react';
+import { View, Text, StyleSheet } from 'react-native';
+
+export default function StockScreen() {
+  return (
+    <View style={styles.container}>
+      <Text style={styles.title}>Inventory</Text>
+      <Text style={styles.subtitle}>
+        Manage your business stock in one place.
+      </Text>
+
+      <View style={styles.card}>
+        <Text style={styles.number}>0</Text>
+        <Text style={styles.label}>Total Products</Text>
+      </View>
+
+      <View style={styles.card}>
+        <Text style={styles.number}>0</Text>
+        <Text style={styles.label}>Low Stock Items</Text>
+      </View>
+
+      <Text style={styles.note}>
+        Your inventory management screen is ready for development.
+      </Text>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#F0F8F7',
+    padding: 24,
+    paddingTop: 65,
+  },
+  title: {
+    fontSize: 30,
+    fontWeight: 'bold',
+    color: '#087F70',
+  },
+  subtitle: {
+    fontSize: 15,
+    color: '#667085',
+    marginTop: 8,
+    marginBottom: 28,
+  },
+  card: {
+    backgroundColor: '#FFFFFF',
+    padding: 24,
+    borderRadius: 18,
+    marginBottom: 16,
+  },
+  number: {
+    fontSize: 32,
+    fontWeight: 'bold',
+    color: '#087F70',
+  },
+  label: {
+    fontSize: 15,
+    color: '#667085',
+    marginTop: 5,
+  },
+  note: {
+    color: '#667085',
+    marginTop: 15,
+    fontSize: 13,
+  },
+});
